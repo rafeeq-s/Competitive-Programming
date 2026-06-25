@@ -1,0 +1,1 @@
+{"name":"Local: H","url":"c:\\MyCode\\CPP\\Lomba\\Arkavidia 2026\\H.cpp","tests":[{"id":1770438968599,"input":"2 5\nalgo\nalpro\n?\n+ almanac\n?\n- algo\n?","output":"2\n6\n2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Lomba\\Arkavidia 2026\\H.cpp","group":"local","local":true}

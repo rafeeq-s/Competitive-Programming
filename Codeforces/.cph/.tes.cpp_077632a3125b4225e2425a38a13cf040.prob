@@ -1,0 +1,1 @@
+{"name":"Local: tes","url":"c:\\MyCode\\CPP\\Codeforces\\tes.cpp","tests":[{"id":1772703024510,"input":"6\n{[()]}","output":"YES"},{"id":1772814514376,"input":"5\n)({]}","output":"NO"},{"id":1772815365548,"input":"6\n(()())","output":"YES"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\tes.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: 1200_AND0SumBig","url":"c:\\MyCode\\CPP\\Codeforces\\1200_AND0SumBig.cpp","tests":[{"id":1777199905446,"input":"2\n2 2\n100000 20\n","output":"4\n226732710\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\1200_AND0SumBig.cpp","group":"local","local":true}

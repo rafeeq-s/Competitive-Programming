@@ -1,0 +1,1 @@
+{"name":"Local: 800_BoringApartments","url":"c:\\MyCode\\CPP\\Codeforces\\800_BoringApartments.cpp","tests":[{"id":1768752759966,"input":"4\n22\n9999\n1\n777","output":"13\n90\n1\n66"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\800_BoringApartments.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: 1100_ViciousLabyrinth","url":"c:\\MyCode\\CPP\\Codeforces\\1100_ViciousLabyrinth.cpp","tests":[{"id":1776353782318,"input":"2\n2 1\n3 2","output":"2 1\n2 3 2\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\1100_ViciousLabyrinth.cpp","group":"local","local":true}

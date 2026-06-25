@@ -1,0 +1,7 @@
+s aaabb
+s aaabb
+s aaabb
+s aaabb
+s abb
+s abb
+s aaaaaaaaaaaaaaaaaabb

@@ -1,0 +1,1 @@
+{"name":"Local: 1100_DriftingAway","url":"c:\\MyCode\\CPP\\Codeforces\\1100_DriftingAway.cpp","tests":[{"id":1777829953786,"input":"4\n*****\n<<<>\n>*<\n*\n","output":"-1\n3\n-1\n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\1100_DriftingAway.cpp","group":"local","local":true}

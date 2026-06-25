@@ -1,0 +1,1 @@
+{"name":"Local: 1500_TenzingAndBalls","url":"c:\\MyCode\\CPP\\Codeforces\\1500_TenzingAndBalls.cpp","tests":[{"id":1776355653458,"input":"2\n5\n1 2 2 3 3\n4\n1 2 1 2\n","output":"4\n3\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\1500_TenzingAndBalls.cpp","group":"local","local":true}

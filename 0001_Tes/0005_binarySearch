@@ -1,0 +1,42 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int binarySearchIterative(const vector<int>& arr, int target) {
+    int left = 0;
+    int right = arr.size() - 1;
+
+    while (left <= right) {
+        // Calculate mid to prevent potential overflow (better than (left+right)/2)
+        int mid = left + (right - left) / 2;
+
+        // Check if target is present at mid
+        if (arr[mid] == target) {
+            return mid; // Element found, return its index
+        }
+
+        // If target greater, ignore left half
+        if (arr[mid] < target) {
+            left = mid + 1;
+        }
+        // If target is smaller, ignore right half
+        else {
+            right = mid - 1;
+        }
+    }
+
+    // If we reach here, the element was not found
+    return -1;
+}
+
+int lowerBound(const std::vector<int>& arr, int target) {
+    int left = 0, right = arr.size(); // Use size (not size-1) for 'not found' case
+    while (left < right) {
+        int mid = left + (right - left) / 2;
+        if (arr[mid] >= target) {
+            right = mid; // Candidate found, look left for a smaller one
+        } else {
+            left = mid + 1; // Too small, look right
+        }
+    }
+    return left; // Returns the index of the first element >= target
+}

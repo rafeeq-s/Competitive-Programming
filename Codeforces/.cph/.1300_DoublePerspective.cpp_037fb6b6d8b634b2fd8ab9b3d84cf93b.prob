@@ -1,0 +1,1 @@
+{"name":"Local: 1300_DoublePerspective","url":"c:\\MyCode\\CPP\\Codeforces\\1300_DoublePerspective.cpp","tests":[{"id":1776345055773,"input":"2\n1\n1 2\n4\n1 2\n2 3\n1 3\n3 5","output":"1\n1\n3\n1 2 4\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\1300_DoublePerspective.cpp","group":"local","local":true}

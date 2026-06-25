@@ -1,0 +1,1 @@
+{"name":"Local: 800_SuminBinaryTree","url":"c:\\MyCode\\CPP\\Codeforces\\800_SuminBinaryTree.cpp","tests":[{"id":1778468980812,"input":"6\n3\n10\n37\n1\n10000000000000000\n15\n","output":"4\n18\n71\n1\n19999999999999980\n26\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\800_SuminBinaryTree.cpp","group":"local","local":true}

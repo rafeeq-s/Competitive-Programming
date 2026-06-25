@@ -1,0 +1,1 @@
+{"name":"Local: 800_MapleAndMultiplication","url":"c:\\MyCode\\CPP\\Codeforces\\800_MapleAndMultiplication.cpp","tests":[{"id":1776874207186,"input":"3\n1 2\n10 3\n1000 1000\n","output":"1\n2\n0\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\800_MapleAndMultiplication.cpp","group":"local","local":true}

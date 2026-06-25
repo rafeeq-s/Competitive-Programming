@@ -1,0 +1,1 @@
+{"name":"Local: B","url":"c:\\MyCode\\CPP\\AtCoder\\260509_\\B.cpp","tests":[{"id":1778328462806,"input":"3\n3 10 20 30\n1 7\n4 5 6 7 8\n3 4\n","output":"8"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\AtCoder\\260509_\\B.cpp","group":"local","local":true}

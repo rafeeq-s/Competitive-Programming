@@ -1,0 +1,1 @@
+{"name":"Local: b","url":"c:\\MyCode\\Competitive Programming\\AtCoder\\260613_Beginner\\b.cpp","tests":[{"id":1781352587258,"input":"4\n1 2\n1 3\n1 2\n3 1 2 3\n","output":"1 4\n3 1 3 4\n2 2 4\n0\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\Competitive Programming\\AtCoder\\260613_Beginner\\b.cpp","group":"local","local":true}

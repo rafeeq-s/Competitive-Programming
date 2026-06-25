@@ -1,0 +1,30 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+vector<string> kelompokkanFile(vector<string> &folder){
+    map<string, int> nama;
+
+    for(string s : folder){
+        for(int i = s.size()-1; i >= 0; i--){
+            if(i =='.'){
+                string ekstensi = s.substr(i, s.size()-i-1);
+                nama[ekstensi]++;
+            }
+        }
+    }
+
+    vector<string> ans;
+    for(auto it : nama){
+        string res = it.first + ";" + to_string(it.second);
+        ans.push_back(res);
+    }
+    return ans;
+}
+
+int main(){
+    vector<string> folder = {"projectA.cpp", "projectB.c#", "projce.cpp"};
+    for(string s : kelompokkanFile(folder)){
+        cout << s << " ";
+    }
+    return 0;
+}

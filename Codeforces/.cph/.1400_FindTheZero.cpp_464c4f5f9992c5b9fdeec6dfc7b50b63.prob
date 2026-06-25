@@ -1,0 +1,1 @@
+{"name":"Local: 1400_FindTheZero","url":"c:\\MyCode\\Competitive Programming\\Codeforces\\1400_FindTheZero.cpp","tests":[{"id":1779815874231,"input":"1\n2\n0\n0","output":"? 3 4\n? 1 3\n? 1 4\n! 2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\Competitive Programming\\Codeforces\\1400_FindTheZero.cpp","group":"local","local":true}

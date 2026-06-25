@@ -1,0 +1,1 @@
+{"name":"Local: 800_EqualOrNotEqual","url":"c:\\MyCode\\CPP\\Codeforces\\800_EqualOrNotEqual.cpp","tests":[{"id":1778609389300,"input":"4\nEEE\nEN\nENNEENE\nNENN\n","output":"YES\nNO\nYES\nYES\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\800_EqualOrNotEqual.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: hugePile","url":"c:\\MyCode\\CPP\\0001_Tes\\hugePile.cpp","tests":[{"id":1773818509943,"input":"4\n10 3\n11 5\n21 4\n1000000000 1","output":"2\n1\n-1\n29\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\0001_Tes\\hugePile.cpp","group":"local","local":true}

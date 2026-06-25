@@ -1,0 +1,1 @@
+{"name":"Local: letter_cf","url":"c:\\MyCode\\CPP\\0001_Tes\\letter_cf.cpp","tests":[{"id":1775203196886,"input":"3 6\n10 15 12\n1 9 12 23 26 37\n","output":"1 1\n1 9\n2 2\n2 13\n3 1\n3 12\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\0001_Tes\\letter_cf.cpp","group":"local","local":true}

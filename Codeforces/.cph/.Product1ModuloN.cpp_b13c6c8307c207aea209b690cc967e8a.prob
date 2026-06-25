@@ -1,0 +1,1 @@
+{"name":"Local: Product1ModuloN","url":"c:\\MyCode\\CPP\\Codeforces\\Product1ModuloN.cpp","tests":[{"id":1777216326525,"input":"8","output":"4\n1 3 5 7 "},{"id":1777216331786,"input":"5","output":"3\n1 2 3 "}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\Product1ModuloN.cpp","group":"local","local":true}

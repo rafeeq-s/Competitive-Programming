@@ -1,0 +1,1 @@
+{"name":"Local: 800_MeaningMean","url":"c:\\MyCode\\CPP\\Codeforces\\800_MeaningMean.cpp","tests":[{"id":1771512660769,"input":"3\n5\n1 7 8 4 5\n3\n2 6 5\n5\n5 5 5 5 5","output":"6\n4\n5"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Codeforces\\800_MeaningMean.cpp","group":"local","local":true}

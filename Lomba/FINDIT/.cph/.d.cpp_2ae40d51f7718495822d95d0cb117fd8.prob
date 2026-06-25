@@ -1,0 +1,1 @@
+{"name":"Local: d","url":"c:\\MyCode\\CPP\\Lomba\\FINDIT\\d.cpp","tests":[{"id":1777096487609,"input":"12 11\n1 2\n3 2\n4 3\n5 2\n2 6\n12 6\n9 12\n10 9\n7 8\n8 9\n11 9","output":"65528"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\Lomba\\FINDIT\\d.cpp","group":"local","local":true}

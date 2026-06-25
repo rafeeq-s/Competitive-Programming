@@ -1,0 +1,1 @@
+{"name":"Local: countingRoom","url":"c:\\MyCode\\CPP\\CSES\\Graph Algorithm\\countingRoom.cpp","tests":[{"id":1775230320019,"input":"5 8\n########\n#..#...#\n####.#.#\n#..#...#\n########","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\CPP\\CSES\\Graph Algorithm\\countingRoom.cpp","group":"local","local":true}
