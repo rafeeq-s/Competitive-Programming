@@ -1,61 +1,49 @@
-#include <bits/stdc++.h>
+#include <iostream>
+#include <vector>
+#include <string>
+
 using namespace std;
 
-#define fastio() ios_base::sync_with_stdio(false);cin.tie(NULL);cout.tie(NULL)
-#define int long long
-#define en "\n"
-#define all(x) (x).begin(), (x).end()
-#define rall(x) (x).rbegin(), (x).rend()
-#define f0r(i, start, n) for(int i = start; i < n; ++i)
-#define f0rr(i, start, n) for(int i = start; i >= n; --i)
+int main() {
+    ios_base::sync_with_stdio(false); 
+    cin.tie(NULL);
 
-#ifndef ONLINE_JUDGE
-#define debug(x) cerr << #x <<" "; _print(x); cerr << endl;
-#define debug2(x, y) cerr << #x << " " << #y << " "; _print(x); cerr << " "; _print(y); cerr << endl;
-#else
-#define debug(x)
-#define debug2(x, y)
-#endif
+    int tc; 
+    cin >> tc;
+    while (tc--) {
+        int n; cin >> n;
+        string s; cin >> s;
+        
+        long long ans = 0;
+        int alt = 0; // Menghitung panjang alternating string
+        vector<long long> dp(3, 0); // Menyimpan jumlah substring untuk mod 0, 1, 2
 
-void _print(int32_t t) {cerr << t;}
-void _print(int t) {cerr << t;}
-void _print(unsigned long long t) {cerr << t;}
-void _print(string t) {cerr << '"' << t << '"';}
-void _print(char t) {cerr << '\'' << t << '\'';}
-void _print(const char *t) {cerr << '"' << t << '"';}
-void _print(double t) {cerr << t;}
-void _print(bool t) {cerr << (t ? "true" : "false");}
+        for (int i = 0; i < n; i++) {
+            vector<long long> temp(3, 0);
+            if (s[i] == '1') {
+                temp[0] = dp[2];
+                temp[1] = dp[0] + 1; // +1 untuk substring yang terdiri dari karakter '1' itu sendiri
+                temp[2] = dp[1];
+            } else {
+                temp[0] = dp[1];
+                temp[1] = dp[2];
+                temp[2] = dp[0] + 1; // +1 untuk substring yang terdiri dari karakter '0' itu sendiri
+            }
+            dp = temp;
 
-template <class T, class V> void _print(pair <T, V> p);
-template <class T> void _print(T v);
+            for(int i=0; i<3; ++i){
+                cout<<dp[i]<<" ";
+            }
+            cout<< endl;
+            // Update panjang alternating string
+            if (i > 0 && s[i] != s[i - 1]) alt++;
+            else alt = 1;
 
-template <class T, class V> void _print(pair <T, V> p) {
-    cerr << "{"; _print(p.first); cerr << ", "; _print(p.second); cerr << "}";
-}
-
-template <class T> void _print(T v) {
-    cerr << "[ "; 
-    for (auto i : v) {
-        _print(i); 
-        cerr << " ";
-    } 
-    cerr << "]";
-}
-
-const int MOD = 1e9+7;
-const int INF = 1e18+7;
-
-void solve() {
-    int n; cin>>n;
-    string s; cin>>s;
-    
-}
-
-signed main() {
-    #ifndef ONLINE_JUDGE
-        // freopen("Error.txt", "w", stderr);
-    #endif
-    fastio();
-    // int t; cin >> t; while(t--)
-    solve();
+            // Tambahkan hasil yang valid (mod 1 dan 2) dan kurangi alternating ganjil
+            ans += dp[1] + dp[2] - (alt - 1) / 2;
+            cout<<alt<<" "<<ans<<"\n";
+        }
+        cout << ans << "\n";
+    }
+    return 0;
 }
