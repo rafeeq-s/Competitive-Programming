@@ -47,21 +47,25 @@ const int INF = 1e18+7;
 
 void solve() {
     int n; cin>>n;
-    vector<int> a(n), t, s;
+    vector<int> a(n);
     for(int&i: a)cin>>i;
-    int ans=0, mxi=0, mx=a[0];
-    f0r(i, 1, n){
-        if(a[i]>mx){
-            mx=a[i];
-            mxi=i;
+    // if(n<=2){
+    //     cout<<"0\n";
+    //     return;
+    // }
+    int t=INF, s=INF, ans=0;
+    for(int&i:a){
+        if(t>s) swap(t, s);
+        debug2(t,s)
+        if(i<=t) t=i;
+        else if(i<=s) s=i;
+        else{
+            t=i;
+            ++ans;
         }
     }
-    t.emplace_back(a[mxi]);
-    f0r(i, 0, mxi) s.emplace_back(a[i]);
-    f0r(i, mxi+1, n) (t.back() >= a[i]? t.emplace_back(a[i]): s.emplace_back(a[i]));
-    f0r(i, 1, s.size()) (s[i-1] < s[i]? ++ans: ans);
-    debug2(t, s)
-    cout<<(ans)<<en;
+    cout<<ans<<en;
+    debug("")
 }
 
 signed main() {
