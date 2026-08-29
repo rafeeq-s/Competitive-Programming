@@ -1,0 +1,1 @@
+{"name":"Local: 1200_chess","url":"c:\\MyCode\\Competitive Programming\\Codeforces\\1200_chess.cpp","tests":[{"id":1787932090702,"input":"a1\nb2\n","output":"44"},{"id":1787932099365,"input":"a8\nd4\n","output":"38"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\MyCode\\Competitive Programming\\Codeforces\\1200_chess.cpp","group":"local","local":true}
